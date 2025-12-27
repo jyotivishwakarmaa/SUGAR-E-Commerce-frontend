@@ -9,7 +9,7 @@ import BackEndUrl from "./src/utils/BackEndUrl";
 import axios from "axios";
 import Home from "./src/Components/Home";
 import VideoCards from "./src/Components/VideoCards";
-import Imageslide from "./src/Components/imageslide";
+import Imageslide from '../client/src/Components/Imageslide';
 
 const Layout = () => {
   return (
