@@ -1,6 +1,6 @@
 import React from 'react'
 import image1 from "../images/Launch-SUGAR.webp";
-import image2 from "../images/face.webp"
+import image2 from "../images/Face.webp"
 import image3 from "../images/Nail.webp"
 import image4 from "../images/lipsmackup.webp"
 const Imagesec = () => {
